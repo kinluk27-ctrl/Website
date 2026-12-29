@@ -1,0 +1,7 @@
+name = "website"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "80a86678da1e4792975226b49b9e6ea1"
