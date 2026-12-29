@@ -1,0 +1,12 @@
+# ScriptGuard CF — konfigurasi Wrangler (deploy via CLI)
+# Jika deploy lewat Dashboard (copy-paste), file ini tidak wajib.
+
+name = "scriptguard"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+
+# WAJIB diganti: buat KV namespace dulu, lalu tempel ID-nya di sini.
+#   npx wrangler kv namespace create SCRIPTGUARD
+[[kv_namespaces]]
+binding = "KV"
+id = "GANTI_DENGAN_ID_KV_NAMESPACE_KAMU"
